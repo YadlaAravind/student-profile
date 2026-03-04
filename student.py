@@ -1,0 +1,13 @@
+#student profile
+name=input("enter the name:")
+mobileno=input("enter the mobile:")
+mailid=input("enter the mailid:")
+college=input("enter the college name:")
+branch=input("enter the branch:")
+print("student profile.....")
+print("................")
+print("student name is",name)
+print("mobileno is",mobileno)
+print("mailid is",mailid)
+print("college name is",college)
+print("branch is",branch)
